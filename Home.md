@@ -1,1 +1,1 @@
-Welcome to the meguca wiki!
+Add whatever useful info here. 
